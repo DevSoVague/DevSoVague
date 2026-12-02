@@ -1,7 +1,7 @@
 # Devavrath Sandeep
 
-MS in Artificial Intelligence Engineering (Biomedical Engineering), Carnegie Mellon University. 
-BTech in Bioengineering, IIT Jodhpur. 
+- MS in Artificial Intelligence Engineering (Biomedical Engineering), Carnegie Mellon University. 
+- BTech in Bioengineering, IIT Jodhpur. 
 
 I build ML and agentic systems for health and biotech.
 
